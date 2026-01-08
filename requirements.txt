@@ -1,0 +1,26 @@
+# Chess AI vs AI - Proyek Skripsi
+# Dependencies untuk simulasi pertandingan catur AI
+# Compatible with Streamlit Cloud
+
+# Core dependencies
+python-chess>=1.999
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.18.0
+
+# Web UI
+streamlit>=1.28.0
+
+# Optional: Deep Learning (untuk lokal dengan GPU)
+# torch>=2.0.0
+# stable-baselines3>=2.0.0
+
+# Optional: Stockfish wrapper (untuk lokal)
+# stockfish>=3.28.0
+
+# Analysis
+scipy>=1.10.0

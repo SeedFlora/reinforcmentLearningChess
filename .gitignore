@@ -1,0 +1,45 @@
+# Git ignore untuk Chess AI vs AI project
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Stockfish (tidak perlu di-upload karena terlalu besar)
+stockfish/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Model checkpoints (besar)
+checkpoints/
+*.pt
+*.pth
+*.h5
+
+# Thesis results (optional - uncomment jika ingin include)
+# thesis_results/
