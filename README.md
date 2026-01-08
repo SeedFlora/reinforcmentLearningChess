@@ -290,9 +290,9 @@ port = 8501
 
 # 👨‍🎓 Author
 
-**[Your Name]**
-- Program Studi: [Your Program]
-- Universitas: [Your University]
+**[Nanashibito]**
+- Program Studi: Computer Science
+- Universitas: Binus University
 - Tahun: 2026
 
 ---
@@ -301,11 +301,11 @@ port = 8501
 
 ```bibtex
 @misc{chess_ai_vs_ai_2026,
-  author = {Your Name},
+  author = {nanashibito},
   title = {Chess AI vs AI: Human-in-the-Loop Reinforcement Learning Analysis},
   year = {2026},
   publisher = {GitHub},
-  howpublished = {\url{https://github.com/YOUR_USERNAME/chess-ai-vs-ai}}
+  howpublished = {\url{https://github.com/SeedFlora/reinforcmentLearningChess}}
 }
 ```
 
