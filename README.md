@@ -142,18 +142,26 @@ ELO Rating: ~3500+ (strongest chess engine)
 
 # 🚀 Quick Start
 
+## Prerequisites
+- **Python 3.10+** (download: https://www.python.org/downloads/)
+- **Git** (download: https://git-scm.com/downloads)
+- **Tidak perlu Docker!** ✅
+
 ## Local Installation
 
 ```bash
 # Clone repository
-git clone https://github.com/YOUR_USERNAME/chess-ai-vs-ai.git
-cd chess-ai-vs-ai
+git clone https://github.com/SeedFlora/reinforcmentLearningChess.git
+cd reinforcmentLearningChess
 
 # Create virtual environment
 python -m venv venv
 
-# Activate (Windows)
+# Activate (Windows PowerShell)
 .\venv\Scripts\activate
+
+# Activate (Windows CMD)
+venv\Scripts\activate.bat
 
 # Activate (Linux/Mac)
 source venv/bin/activate
@@ -161,15 +169,33 @@ source venv/bin/activate
 # Install dependencies
 pip install -r requirements.txt
 
-# Download Stockfish
-python download_stockfish.py
-
-# Run Streamlit app
+# Run Streamlit app (tanpa Stockfish - pakai Minimax built-in)
 streamlit run chess_visualizer.py
 ```
 
+### Optional: Install Stockfish (untuk engine yang lebih kuat)
+```bash
+# Download Stockfish otomatis
+python download_stockfish.py
+
+# Atau manual download dari: https://stockfishchess.org/download/
+# Extract ke folder stockfish/
+```
+
+### Troubleshooting
+```bash
+# Jika streamlit tidak ditemukan:
+pip install streamlit
+
+# Jika ada error import:
+pip install python-chess numpy pandas plotly
+
+# Jika ingin GPU support untuk PPO training:
+pip install torch --index-url https://download.pytorch.org/whl/cu118
+```
+
 ## 🌐 Live Demo
-🔗 **[Launch Streamlit App](https://chess-ai-vs-ai.streamlit.app)**
+🔗 **[Launch Streamlit App](https://seedflora-reinforcmentlearningchess.streamlit.app)**
 
 ---
 
